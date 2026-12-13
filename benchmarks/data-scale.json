@@ -1,0 +1,157 @@
+{
+  "filter_counts": {
+    "seen": 1295,
+    "unsuitable": 513,
+    "duplicate_ids": 0,
+    "duplicate_texts": 38
+  },
+  "train_args": [
+    "--width",
+    "128",
+    "--heads",
+    "4",
+    "--layers",
+    "4",
+    "--seq-len",
+    "64",
+    "--vocab-size",
+    "2048",
+    "--epochs",
+    "8",
+    "--batch-size",
+    "16",
+    "--learning-rate",
+    "0.001",
+    "--byte-fallback"
+  ],
+  "arms": {
+    "320": {
+      "sha256": "e395717ea94e05e290b7bc79b75da350fc7c73092268b1372bc1a857ff7e524d",
+      "runs": [
+        {
+          "seed": 11,
+          "config": {
+            "vocab_size": 2048,
+            "d_model": 128,
+            "num_heads": 4,
+            "num_layers": 4,
+            "hidden_dim": 512,
+            "seq_len": 64
+          },
+          "epoch": 6,
+          "vocabulary": "428f1faa15006484d6d7577b50b2f3e1a9a8115cbf00556e93a8415dbf12e384",
+          "train_targets": 40093,
+          "test_targets": 8300,
+          "test_bytes": 59768,
+          "model_bpb": 1.1455124028534507,
+          "unigram_bpb": 1.3046345818363607,
+          "bigram_bpb": 1.1192277546198917
+        },
+        {
+          "seed": 42,
+          "config": {
+            "vocab_size": 2048,
+            "d_model": 128,
+            "num_heads": 4,
+            "num_layers": 4,
+            "hidden_dim": 512,
+            "seq_len": 64
+          },
+          "epoch": 6,
+          "vocabulary": "428f1faa15006484d6d7577b50b2f3e1a9a8115cbf00556e93a8415dbf12e384",
+          "train_targets": 40093,
+          "test_targets": 8300,
+          "test_bytes": 59768,
+          "model_bpb": 1.1413936132528681,
+          "unigram_bpb": 1.3046345818363607,
+          "bigram_bpb": 1.1192277546198917
+        },
+        {
+          "seed": 73,
+          "config": {
+            "vocab_size": 2048,
+            "d_model": 128,
+            "num_heads": 4,
+            "num_layers": 4,
+            "hidden_dim": 512,
+            "seq_len": 64
+          },
+          "epoch": 6,
+          "vocabulary": "428f1faa15006484d6d7577b50b2f3e1a9a8115cbf00556e93a8415dbf12e384",
+          "train_targets": 40093,
+          "test_targets": 8300,
+          "test_bytes": 59768,
+          "model_bpb": 1.1442759715796338,
+          "unigram_bpb": 1.3046345818363607,
+          "bigram_bpb": 1.1192277546198917
+        }
+      ],
+      "mean": 1.143727329228651,
+      "sd": 0.0021134955087332846
+    },
+    "640": {
+      "sha256": "609613774140ff3076cc1ff065e2db2efda518a524103e01edf4739daaa6f375",
+      "runs": [
+        {
+          "seed": 11,
+          "config": {
+            "vocab_size": 2048,
+            "d_model": 128,
+            "num_heads": 4,
+            "num_layers": 4,
+            "hidden_dim": 512,
+            "seq_len": 64
+          },
+          "epoch": 5,
+          "vocabulary": "5164f9de365c7368a1c05256dba17da314d3bcf56b1cfc79d535b78919514d2f",
+          "train_targets": 79512,
+          "test_targets": 8177,
+          "test_bytes": 59768,
+          "model_bpb": 1.053964546561576,
+          "unigram_bpb": 1.2841945292051875,
+          "bigram_bpb": 1.0664582018206157
+        },
+        {
+          "seed": 42,
+          "config": {
+            "vocab_size": 2048,
+            "d_model": 128,
+            "num_heads": 4,
+            "num_layers": 4,
+            "hidden_dim": 512,
+            "seq_len": 64
+          },
+          "epoch": 5,
+          "vocabulary": "5164f9de365c7368a1c05256dba17da314d3bcf56b1cfc79d535b78919514d2f",
+          "train_targets": 79512,
+          "test_targets": 8177,
+          "test_bytes": 59768,
+          "model_bpb": 1.055358848838993,
+          "unigram_bpb": 1.2841945292051875,
+          "bigram_bpb": 1.0664582018206157
+        },
+        {
+          "seed": 73,
+          "config": {
+            "vocab_size": 2048,
+            "d_model": 128,
+            "num_heads": 4,
+            "num_layers": 4,
+            "hidden_dim": 512,
+            "seq_len": 64
+          },
+          "epoch": 5,
+          "vocabulary": "5164f9de365c7368a1c05256dba17da314d3bcf56b1cfc79d535b78919514d2f",
+          "train_targets": 79512,
+          "test_targets": 8177,
+          "test_bytes": 59768,
+          "model_bpb": 1.0529694683413418,
+          "unigram_bpb": 1.2841945292051875,
+          "bigram_bpb": 1.0664582018206157
+        }
+      ],
+      "mean": 1.0540976212473034,
+      "sd": 0.0012002359953880023
+    }
+  }
+}

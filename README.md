@@ -13,6 +13,13 @@ On the tracked checkpoint, caching raised median single-thread C++ decode
 throughput from 38.55 to 405.20 tokens/s with peak RSS of 53.14 MiB in both
 modes. Both matched PyTorch on all 77 greedy choices in the fixed Hindi fixtures.
 
+## Hindi data-size experiment
+
+At fixed model size, doubling the deduplicated training sample from 320 to 640
+excerpts lowered three-seed mean held-out bits per byte from 1.1437 to 1.0541.
+See the [controlled experiment and baselines](docs/data-scale.md) for the
+shared test split, training budget and per-seed results.
+
 ## CPU quickstart
 
 Use Python 3.11 or 3.12. From the repo directory:

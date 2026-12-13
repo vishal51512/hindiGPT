@@ -6,6 +6,13 @@ The default architecture uses six decoder blocks, eight attention heads,
 256-dimensional embeddings, and a 128-token context window. This is a text
 generator, not an instruction-tuned chatbot or a fact-checker.
 
+## C++17 CPU inference
+
+[Build, verify and benchmark the standalone runtime](docs/native.md).
+On the tracked checkpoint, caching raised median single-thread C++ decode
+throughput from 38.55 to 405.20 tokens/s with peak RSS of 53.14 MiB in both
+modes. Both matched PyTorch on all 77 greedy choices in the fixed Hindi fixtures.
+
 ## CPU quickstart
 
 Use Python 3.11 or 3.12. From the repo directory:
